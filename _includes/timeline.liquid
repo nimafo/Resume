@@ -3,9 +3,10 @@
   body:has(.tl-wrap) .container { max-width: 1240px; }
   body:has(.tl-wrap) .post-title { font-size: 2.1rem; }
   .tl-wrap { font-family: "Calibri Light", Calibri, Carlito, "Segoe UI", sans-serif; font-weight: 300; display: flex; gap: 12px; }
-  .tl-scroll { flex: 1; min-width: 0; height: 75vh; min-height: 420px; overflow-y: auto; overflow-x: hidden; position: relative; scrollbar-width: thin;
+  .tl-scroll { flex: 1; min-width: 0; height: 75vh; min-height: 420px; overflow-y: auto; overflow-x: hidden; position: relative; scrollbar-width: none;
                -webkit-mask-image: linear-gradient(transparent, #000 4%, #000 92%, transparent);
                        mask-image: linear-gradient(transparent, #000 4%, #000 92%, transparent); }
+  .tl-scroll::-webkit-scrollbar { display: none; }
   .tl { position: relative; }
   .tl svg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
   .tl-axis { stroke: var(--global-text-color); stroke-opacity: .25; }
@@ -21,7 +22,12 @@
   .tl-date { font-size: 12px; opacity: .7; margin-right: 6px; }
   .tl-year { position: absolute; left: 0; width: 38px; text-align: right; font-size: 12px; opacity: .5; transform: translateY(-50%); }
   .tl-legend { flex: 0 0 auto; list-style: none; margin: 0; padding: 8px 0 0; font-size: 13px; line-height: 1.9; }
-  .tl-leg { cursor: default; white-space: nowrap; --cc: var(--c); }
+  .tl-leg { white-space: nowrap; --cc: var(--c); }
+  .tl-text.dim { opacity: .12 !important; pointer-events: none; }
+  .tl-mark.dim { opacity: .05 !important; }
+  .tl-leg { cursor: pointer; user-select: none; }
+  .tl-leg.on { color: var(--cc); font-family: Calibri, Carlito, sans-serif; font-weight: 700; }
+  .tl-legend.filtering .tl-leg:not(.on) { opacity: .45; }
   .tl-leg:hover { color: var(--cc); font-family: Calibri, Carlito, sans-serif; font-weight: 700; }
   @media (max-width: 575px) { .tl-wrap { flex-direction: column-reverse; } .tl-legend { display: flex; flex-wrap: wrap; gap: 0 14px; } }
 </style>
@@ -46,7 +52,7 @@ const CATS = {
   conf:   ["📑", "Conference paper out", "#7b2e24"],
   talk:   ["🎤", "Public talks",         "#8f5b33"],
   teach:  ["🧑‍🏫", "Supervision & teaching", "#515636"],
-  dev:    ["💻", "Development",          "#2b4a2a"],
+  dev:    ["💻", "Development & open source", "#2b4a2a"],
   design: ["📐", "Design",               "#2a3338"],
   award:  ["🏆", "Grant or award",       "#774224"],
   cert:   ["📜", "Certificate",          "#61605c"],
@@ -69,7 +75,12 @@ const tl = document.getElementById("tl");
 const ymd = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 const mk = (tag, attrs) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); return e; };
 const fmt = d => d.toLocaleDateString("en-GB", { month: "short", year: "numeric" });
-let items = [];
+let items = [], sel = null;
+// click a legend item: show only that type, grey out the rest (click again to show all)
+const applyFilter = () => items.forEach(i => {
+  const dim = !!sel && i.cat !== sel && i.cat !== "today";
+  i.textEl.classList.toggle("dim", dim); i.mark.classList.toggle("dim", dim);
+});
 
 // legend (only categories in use)
 updates.forEach(u => { u.cat = ALIAS[u.cat] || u.cat; });
@@ -82,6 +93,12 @@ Object.entries(CATS).forEach(([k, [emo, label, col]]) => {
   li.innerHTML = `<span class="tl-emo">${emo}</span>${label}`;
   li.addEventListener("mouseenter", () => items.forEach(i => i.cat === k && i.set(true)));
   li.addEventListener("mouseleave", () => items.forEach(i => i.cat === k && i.set(false)));
+  li.addEventListener("click", () => {
+    sel = sel === k ? null : k;
+    legend.querySelectorAll(".tl-leg").forEach(x => x.classList.toggle("on", x === li && sel === k));
+    legend.classList.toggle("filtering", !!sel);
+    applyFilter();
+  });
   legend.appendChild(li);
 });
 
@@ -157,6 +174,7 @@ function build() {
   items.forEach(i => i.textEl.style.top = i.ty + "px");
   tl.style.height = Math.max(totalH, ...items.map(i => i.ty + i.h)) + "px";
   scroller.scrollTop = keep;
+  applyFilter();
 }
 
 let day = ymd(new Date()), w = 0, rt = 0;
