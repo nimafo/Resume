@@ -7,14 +7,14 @@
 - start: "2009-09-01"  # ~
   end: "2013-06-30"
   cat: "edu"
-  text: "High school, Maths & Physics — Shahid Ejei (NODET), Isfahan"
+  text: "High school, Maths & Physics, Shahid Ejei (NODET), Isfahan"
 - date: "2013-08-01"  # ~
   cat: "award"
   text: "Top 0.3% in national university entrance exam (of 350,000+)"
 - start: "2013-09-23"
   end: "2017-12-27"
   cat: "edu"
-  text: "BSc Architectural Engineering — Iran University of Science & Technology"
+  text: "BSc Architectural Engineering, Iran University of Science & Technology"
 - date: "2017-09-01"  # ~
   cat: "award"
   text: "Ranked among top 10 students, BSc Architectural Engineering, IUST"
@@ -24,79 +24,79 @@
 - start: "2018-09-22"
   end: "2020-09-09"
   cat: "edu"
-  text: "MSc Energy & Architecture — Shahid Beheshti University"
+  text: "MSc Energy & Architecture, Shahid Beheshti University"
 - date: "2019-06-30"  # ~  set the real date
   cat: "design"
-  text: "MSc design project — High-performance building design (HPBD)"
+  text: "MSc design project: High-performance building design (HPBD)"
   url: "https://nimaforouzandeh.com/assets/HPBD.pdf"
 - date: "2020-09-09"
   cat: "edu"
-  text: "MSc defence — AI for thermal comfort & energy prediction (20/20)"
+  text: "MSc defence: AI for thermal comfort & energy prediction (20/20)"
 - date: "2020-09-20"  # ~
   cat: "award"
   text: "Ranked 1st, MSc Energy & Architecture, summa cum laude"
 - start: "2020-09-21"
   end: "2021-05-31"
   cat: "edu"
-  text: "PhD (unfinished), Dept. of Construction — Shahid Beheshti University"
+  text: "PhD (unfinished), Dept. of Construction, Shahid Beheshti University"
 - start: "2021-09-01"
   end: "2026-03-18"
   cat: "edu"
-  text: "PhD researcher — Architectural Engineering + Technology (AE+T), TU Delft"
+  text: "PhD researcher, Architectural Engineering + Technology (AE+T), TU Delft"
 - date: "2026-03-18"
   cat: "edu"
-  text: "PhD defence — Modelling Daylight for Existing Indoor Spaces"
+  text: "PhD defence: Modelling Daylight for Existing Indoor Spaces"
   url: "https://doi.org/10.71690/abe.2026.05"
 
 # Work
 - start: "2014-06-01"  # ~
   end: "2015-06-30"
   cat: "work"
-  text: "Architect — Chahar-Baq Nesf-e-Jahan Consultants"
+  text: "Architect at Chahar-Baq Nesf-e-Jahan Consultants"
 - start: "2017-06-01"  # ~
   end: "2018-06-30"
   cat: "work"
-  text: "Construction supervisor & technical advisor — Tandis-Ara Consultants"
+  text: "Construction supervisor & technical advisor at Tandis-Ara Consultants"
 - start: "2018-01-01"  # ~
   end: "2018-09-30"
   cat: "work"
-  text: "Building performance specialist & graphic designer — SEPID Group"
+  text: "Building performance specialist & graphic designer at SEPID Group"
 - start: "2018-10-01"  # ~
   end: "2020-12-31"
   cat: "work"
-  text: "Building performance specialist & ML engineer — BSP Group"
+  text: "Building performance specialist & ML engineer at BSP Group"
 - start: "2026-06-01"
   end: "now"
   cat: "work"
-  text: "Postdoctoral researcher — TU Eindhoven"
+  text: "Postdoctoral researcher at TU Eindhoven"
 
 # Journal papers
 - date: "2020-06-01"  # ~
   cat: "paper"
-  text: "[Persian] Daylight & visual comfort in a university library — Sofeh"
+  text: "[Persian] Daylight & visual comfort in a university library, Sofeh"
 - date: "2020-08-01"  # ~
   cat: "paper"
-  text: "Occupant behaviour & energy retrofit of dormitories — J. Cleaner Production"
+  text: "Occupant behaviour & energy retrofit of dormitories, J. Cleaner Production"
   url: "https://doi.org/10.1016/j.jclepro.2020.123556"
 - date: "2021-04-15"  # ~
   cat: "paper"
-  text: "Review of web-based building energy analysis apps — J. Cleaner Production"
+  text: "Review of web-based building energy analysis apps, J. Cleaner Production"
   url: "https://doi.org/10.1016/j.jclepro.2021.127251"
 - date: "2022-03-15"  # ~
   cat: "paper"
-  text: "ML for room energy & thermal comfort in early design — Intelligent Buildings Int."
+  text: "ML for room energy & thermal comfort in early design, Intelligent Buildings Int."
   url: "https://doi.org/10.1080/17508975.2022.2049190"
 - date: "2024-01-15"  # ~
   cat: "paper"
-  text: "Geometrical LoD & material properties in daylight simulation — Energy & Buildings"
+  text: "Geometrical LoD & material properties in daylight simulation, Energy & Buildings"
   url: "https://doi.org/10.1016/j.enbuild.2024.113924"
 - date: "2025-11-01"  # ~
   cat: "paper"
-  text: "Semi-automated indoor geometry reconstruction — Building & Environment"
+  text: "Semi-automated indoor geometry reconstruction, Building & Environment"
   url: "https://doi.org/10.1016/j.buildenv.2025.114045"
 - date: "2026-06-15"  # ~
   cat: "paper"
-  text: "Geometrical Levels of Detail for indoor daylight — Building & Environment"
+  text: "Geometrical Levels of Detail for indoor daylight, Building & Environment"
   url: "https://doi.org/10.1016/j.buildenv.2026.115367"
 
 # Conference papers
@@ -105,7 +105,7 @@
   text: "[Persian] Atrium characteristics & thermal behaviour of offices in Tehran"
 - date: "2020-05-01"  # ~
   cat: "conf"
-  text: "[Persian] Optimal openings for comfort & cross-ventilation — Best Paper Award"
+  text: "[Persian] Optimal openings for comfort & cross-ventilation (Best Paper Award)"
 - date: "2020-05-02"  # ~
   cat: "conf"
   text: "[Persian] Review: occupant behaviour & building energy use"
@@ -127,38 +127,38 @@
 # Talks
 - date: "2022-08-04"
   cat: "talk"
-  text: "Radiance Workshop, Toronto — Efficient daylight modelling for existing buildings"
+  text: "Radiance Workshop, Toronto: Efficient daylight modelling for existing buildings"
   url: "https://www.radiance-online.org/community/workshops/2022-toronto-canada/slides/day2/07_Forouzandeh.pdf"
 - date: "2022-09-07"  # ~
   cat: "talk"
-  text: "Lux Europa 2022, Ljubljana — presentation"
+  text: "Presentation at Lux Europa 2022, Ljubljana"
 - date: "2023-09-14"  # ~
   cat: "talk"
   text: "Radiance Workshop, University of Innsbruck"
 - date: "2023-09-05"  # ~
   cat: "talk"
-  text: "Building Simulation 2023 (IBPSA), Shanghai — presentation"
+  text: "Presentation at Building Simulation 2023 (IBPSA), Shanghai"
 - date: "2025-08-28"
   cat: "talk"
-  text: "Radiance Workshop, EPFL Lausanne — Monitoring daylight (with E. Brembilla)"
+  text: "Radiance Workshop, EPFL Lausanne: Monitoring daylight (with E. Brembilla)"
   url: "https://www.radiance-online.org/community/workshops/2025-laussane-switzerland/slides/thursday/06_Brembilla_Monitoring-Daylight.pdf"
 - date: "2026-07-10"  # ~
   cat: "talk"
-  text: "CIBSE — 3D geometry & material descriptions for accurate CBDM"
+  text: "CIBSE: 3D geometry & material descriptions for accurate CBDM"
 
 # Grants
 - date: "2020-03-01"  # ~
   cat: "award"
-  text: "Received grant: comprehensive web-based design & evaluation of the built environment — INSF"
+  text: "Received grant from INSF: comprehensive web-based design & evaluation of the built environment"
 - date: "2020-04-01"  # ~
   cat: "award"
-  text: "Received grant: thermal & visual comfort evaluation, Faculty of Architecture — SBU"
+  text: "Received grant from SBU: thermal & visual comfort evaluation, Faculty of Architecture"
 - date: "2025-03-01"  # ~
   cat: "award"
-  text: "Received grant: Open Hardware — open spectral daylight sensing (5k€, Open Science TU Delft)"
+  text: "Received grant: Open Hardware, open spectral daylight sensing (5k€, Open Science TU Delft)"
 - date: "2026-02-01"  # ~
   cat: "award"
-  text: "Received grant: Clean Data 4 Clean Weather (50k€, Het Kin Institute) — wrote the proposal"
+  text: "Received grant: Clean Data 4 Clean Weather (50k€, Het Kin Institute); wrote the proposal"
 
 # Teaching
 - start: "2017-02-01"  # ~
@@ -237,35 +237,35 @@
 # Development
 - date: "2022-10-01"  # ~
   cat: "dev"
-  text: "SpectralDB (open data) — contributed measured spectral reflectance data of building materials"
+  text: "SpectralDB (open data): contributed measured spectral reflectance data of building materials"
   url: "https://www.spectraldb.com"
 - date: "2022-10-05"
   cat: "dev"
-  text: "honeybee-radiance (Ladybug Tools) — merged contribution improving the daylight-coefficient CLI documentation (v1.64.73)"
+  text: "honeybee-radiance (Ladybug Tools): merged contribution improving the daylight-coefficient CLI documentation (v1.64.73)"
   url: "https://github.com/ladybug-tools/honeybee-radiance/commit/8d35fe9"
 - date: "2025-05-06"
   cat: "dev"
-  text: "Radiance 6.0 (open source) — found & reported NaN outputs in spectral rtrace; fixed in the next release"
+  text: "Radiance 6.0 (open source): found & reported NaN outputs in spectral rtrace, fixed in the next release"
   url: "https://discourse.radiance-online.org/t/nan-values-from-rtrace/6840"
 - date: "2024-02-19"
   cat: "dev"
-  text: "FormalizedLoD — open code & data for aperture-aware geometrical LoD in daylight simulation"
+  text: "FormalizedLoD: open code & data for aperture-aware geometrical LoD in daylight simulation"
   url: "https://github.com/nimafo/FormalizedLoD"
 - date: "2025-06-23"
   cat: "dev"
-  text: "Indoor-window-reconstruction — C++ semi-automatic window reconstruction from point clouds (TU Delft 3D geoinformation)"
+  text: "Indoor-window-reconstruction: C++ semi-automatic window reconstruction from point clouds (TU Delft 3D geoinformation)"
   url: "https://github.com/tudelft3d/Indoor-window-reconstruction"
 - date: "2026-08-11"
   cat: "dev"
-  text: "apply-action-spectra — Python implementation of CIE S 026 α-opic metrics"
+  text: "apply-action-spectra: Python implementation of CIE S 026 α-opic metrics"
   url: "https://github.com/nimafo/apply-action-spectra"
 - date: "2026-11-07"
   cat: "dev"
-  text: "funviz — in-browser heatmaps of Telegram & WhatsApp chats (fun project)"
+  text: "funviz: in-browser heatmaps of Telegram & WhatsApp chats (fun project)"
   url: "https://nimafo.github.io/funviz/"
 - date: "2026-12-03"
   cat: "dev"
-  text: "Radiance (open source) — found & reported sun/sky calibration bugs in genssky, confirmed by maintainers"
+  text: "Radiance (open source): found & reported sun/sky calibration bugs in genssky, confirmed by maintainers"
   url: "https://discourse.radiance-online.org/t/question-about-genssky-and-white-efficacy-factor/7088"
 
 # Certificates & courses
@@ -288,56 +288,56 @@
 # Service, books, misc.
 - date: "2014-05-01"  # ~
   cat: "other"
-  text: "Executive committee — National Conf. of Contemporary Islamic-Iranian Housing"
+  text: "Executive committee, National Conf. of Contemporary Islamic-Iranian Housing"
 - date: "2014-10-01"  # ~
   cat: "other"
-  text: "Executive committee — 8th Int. Policy Forum on Urban Growth & Conservation"
+  text: "Executive committee, 8th Int. Policy Forum on Urban Growth & Conservation"
 - start: "2015-09-01"  # ~
   end: "2017-06-30"
   cat: "other"
-  text: "Member, Students Scientific Association, IUST — organised scientific trips & complementary courses"
+  text: "Member, Students Scientific Association, IUST; organised scientific trips & complementary courses"
 - date: "2016-06-01"  # ~
   cat: "design"
   text: "Book contribution: Architectural Hand Sketch training book (Karsa)"
 - date: "2020-07-01"  # ~
   cat: "design"
-  text: "Book contribution: Iranian Architecture – Typologies (Goljam), 3D drawings"
+  text: "Book contribution: Iranian Architecture: Typologies (Goljam), 3D drawings"
 - date: "2022-01-01"  # ~
   cat: "other"
   text: "Started contributing to Wikipedia"
 - start: "2022-06-01"  # ~
   end: "2022-08-31"
   cat: "other"
-  text: "Research visit — Design for Climate & Comfort Lab, University of Toronto"
+  text: "Research visit to the Design for Climate & Comfort Lab, University of Toronto"
 - date: "2023-06-01"  # ~
   cat: "other"
   text: "Reviewer for IBPSA BS2023"
 - date: "2023-06-30"  # ~ year only (ORCID)
   cat: "other"
-  text: "Peer review — Building & Environment"
+  text: "Peer review for Building & Environment"
   url: "https://orcid.org/0000-0001-7025-5509"
 - date: "2024-06-30"  # ~ year only (ORCID)
   cat: "other"
-  text: "Peer reviews — J. Building Performance Simulation (2), J. Building Engineering (1)"
+  text: "Peer reviews for J. Building Performance Simulation (2) and J. Building Engineering (1)"
   url: "https://orcid.org/0000-0001-7025-5509"
 - date: "2025-06-30"  # ~ year only (ORCID)
   cat: "other"
-  text: "Peer reviews — J. Building Performance Simulation, J. Building Engineering, LEUKOS"
+  text: "Peer reviews for J. Building Performance Simulation, J. Building Engineering and LEUKOS"
   url: "https://orcid.org/0000-0001-7025-5509"
 - date: "2026-11-03"
   cat: "other"
-  text: "Peer review — Building & Environment"
+  text: "Peer review for Building & Environment"
   url: "https://orcid.org/0000-0001-7025-5509"
 - date: "2026-11-30"
   cat: "other"
-  text: "Peer review — Building & Environment"
+  text: "Peer review for Building & Environment"
   url: "https://orcid.org/0000-0001-7025-5509"
 - date: "2024-01-01"  # ~ set real date (in CV, not on ORCID)
   cat: "other"
-  text: "Peer reviews — J. Facade Design & Engineering, Architectural Engineering and Design Management"
+  text: "Peer reviews for J. Facade Design & Engineering and Architectural Engineering and Design Management"
 - start: "2020-03-28"
   end: "2022-12-06"
   cat: "other"
-  text: "Ladybug Tools forum — helped users with daylight, energy & comfort modelling: 60 posts, 7 accepted solutions"
+  text: "Ladybug Tools forum: helped users with daylight, energy & comfort modelling (60 posts, 7 accepted solutions)"
   url: "https://discourse.ladybug.tools/u/nimafo/activity"
 # TODO: Bouwfysica media item (date + URL)
