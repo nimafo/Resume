@@ -152,7 +152,7 @@ function build() {
     t.style.opacity = op;
     if (i.url) { t.href = i.url; t.target = "_blank"; t.rel = "noopener"; }
     const dl = i.cat === "today" ? now.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })
-             : i.isSpan ? `${fmt(i.s)} – ${i.end === "now" ? "now" : fmt(i.e)}` : fmt(i.s);
+             : i.isSpan ? `${fmt(i.s)} - ${i.end === "now" ? "now" : fmt(i.e)}` : fmt(i.s);
     t.innerHTML = `<span class="tl-emo">${i.emo}</span><span class="tl-date">${dl}</span>`;
     t.appendChild(document.createTextNode(i.text));
     tl.appendChild(t); i.textEl = t; i.h = t.offsetHeight;
