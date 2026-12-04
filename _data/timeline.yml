@@ -1,6 +1,6 @@
 # Homepage timeline. Newest/oldest order does not matter.
 # point: date | span: start + end ("now" = ongoing)
-# cat: edu 🎓, work 💼, paper 📄, conf 📑, talk 🎤, teach 🧑‍🏫 (supervision & teaching), dev 💻, design 📐, award 🏆 (grant or award), cert 📜, other 🤝
+# cat: edu 🎓, work 💼, paper 📄, conf 📑, talk 🎤, teach 🧑‍🏫 (supervision & teaching), dev 💻 (development & open source), design 📐, award 🏆 (grant or award), cert 📜, other 🤝
 # Entries marked  # ~  have an approximate date.
 
 # Education & milestones
@@ -11,8 +11,8 @@
 - date: "2013-08-01"  # ~
   cat: "award"
   text: "Top 0.3% in national university entrance exam (of 350,000+)"
-- start: "2013-09-01"  # ~
-  end: "2018-01-31"
+- start: "2013-09-23"
+  end: "2017-12-27"
   cat: "edu"
   text: "BSc Architectural Engineering — Iran University of Science & Technology"
 - date: "2017-09-01"  # ~
@@ -21,7 +21,7 @@
 - date: "2018-03-01"  # ~
   cat: "award"
   text: "Ranked 20th in national Master's entrance exam (of 7,000+)"
-- start: "2018-09-01"  # ~ start
+- start: "2018-09-22"
   end: "2020-09-09"
   cat: "edu"
   text: "MSc Energy & Architecture — Shahid Beheshti University"
@@ -235,6 +235,10 @@
   text: "Challenge-Based Learning, Built Environment, TU/e"
 
 # Development
+- date: "2022-10-01"  # ~
+  cat: "dev"
+  text: "SpectralDB (open data) — contributed measured spectral reflectance data of building materials"
+  url: "https://www.spectraldb.com"
 - date: "2022-10-05"
   cat: "dev"
   text: "honeybee-radiance (Ladybug Tools) — merged contribution improving the daylight-coefficient CLI documentation (v1.64.73)"
@@ -308,10 +312,29 @@
 - date: "2023-06-01"  # ~
   cat: "other"
   text: "Reviewer for IBPSA BS2023"
-- start: "2023-01-01"  # ~ start
-  end: "now"
+- date: "2023-06-30"  # ~ year only (ORCID)
   cat: "other"
-  text: "Peer reviewer — Building & Environment, LEUKOS, JBPS, J. Building Engineering, J. Facade Design & Eng., AEDM"
+  text: "Peer review — Building & Environment"
+  url: "https://orcid.org/0000-0001-7025-5509"
+- date: "2024-06-30"  # ~ year only (ORCID)
+  cat: "other"
+  text: "Peer reviews — J. Building Performance Simulation (2), J. Building Engineering (1)"
+  url: "https://orcid.org/0000-0001-7025-5509"
+- date: "2025-06-30"  # ~ year only (ORCID)
+  cat: "other"
+  text: "Peer reviews — J. Building Performance Simulation, J. Building Engineering, LEUKOS"
+  url: "https://orcid.org/0000-0001-7025-5509"
+- date: "2026-11-03"
+  cat: "other"
+  text: "Peer review — Building & Environment"
+  url: "https://orcid.org/0000-0001-7025-5509"
+- date: "2026-11-30"
+  cat: "other"
+  text: "Peer review — Building & Environment"
+  url: "https://orcid.org/0000-0001-7025-5509"
+- date: "2024-01-01"  # ~ set real date (in CV, not on ORCID)
+  cat: "other"
+  text: "Peer reviews — J. Facade Design & Engineering, Architectural Engineering and Design Management"
 - start: "2020-03-28"
   end: "2022-12-06"
   cat: "other"
