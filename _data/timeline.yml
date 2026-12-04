@@ -24,7 +24,7 @@
 - start: "2018-09-22"
   end: "2020-09-09"
   cat: "edu"
-  text: "MSc Energy & Architecture, Shahid Beheshti University"
+  text: "MSc Building Sciences, Shahid Beheshti University"
 - date: "2019-06-30"  # ~  set the real date
   cat: "design"
   text: "MSc design project: High-performance building design (HPBD)"
@@ -35,10 +35,10 @@
 - date: "2020-09-20"  # ~
   cat: "award"
   text: "Ranked 1st, MSc Energy & Architecture, summa cum laude"
-- start: "2020-09-21"
-  end: "2021-05-31"
-  cat: "edu"
-  text: "PhD (unfinished), Dept. of Construction, Shahid Beheshti University"
+# - start: "2020-09-21"
+#   end: "2021-05-31"
+#   cat: "edu"
+#   text: "PhD (unfinished), Dept. of Construction, Shahid Beheshti University"
 - start: "2021-09-01"
   end: "2026-03-18"
   cat: "edu"
@@ -68,7 +68,7 @@
 - start: "2026-06-01"
   end: "now"
   cat: "work"
-  text: "Postdoctoral researcher at TU Eindhoven"
+  text: "Postdoctoral researcher at TU Eindhoven | VELUX"
 
 # Journal papers
 - date: "2020-06-01"  # ~
@@ -131,13 +131,13 @@
   url: "https://www.radiance-online.org/community/workshops/2022-toronto-canada/slides/day2/07_Forouzandeh.pdf"
 - date: "2022-09-07"  # ~
   cat: "talk"
-  text: "Presentation at Lux Europa 2022, Ljubljana"
+  text: "Presentation at Lux Europa 2022, Prague"
 - date: "2023-09-14"  # ~
   cat: "talk"
   text: "Radiance Workshop, University of Innsbruck"
 - date: "2023-09-05"  # ~
   cat: "talk"
-  text: "Presentation at Building Simulation 2023 (IBPSA), Shanghai"
+  text: "Presentation at Building Simulation 2023 (IBPSA), Online"
 - date: "2025-08-28"
   cat: "talk"
   text: "Radiance Workshop, EPFL Lausanne: Monitoring daylight (with E. Brembilla)"
