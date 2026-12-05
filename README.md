@@ -2,7 +2,8 @@ Content for [nimaforouzandeh.com](nimaforouzandeh.com)
 
 
 
-To dos:
-- review the time line
+To dos timeline:
+- review the time line: HPBD
 - Photography
-- IBPSA IRAN
+- Add IBPSA IRAN
+- Increase spacing
